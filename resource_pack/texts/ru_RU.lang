@@ -1,4 +1,4 @@
-pack.name=Death Locator ${version}
+pack.name=Death Locator
 pack.description=Метки на панели навигации помогают вернуться к местам гибели.
 commands.bizcub.death_locator.description=Настроить показ меток смерти или удалить метки
 death_locator.use_recovery_compass=Для показа меток хотя бы одному игроку нужен компас восстановления.

@@ -1,4 +1,4 @@
-pack.name=Death Locator ${version}
+pack.name=Death Locator
 pack.description=Death markers on the locator bar guide you back to where you died.
 commands.bizcub.death_locator.description=Configure death marker visibility or clear markers
 death_locator.use_recovery_compass=At least one player needs a recovery compass to show death markers.
