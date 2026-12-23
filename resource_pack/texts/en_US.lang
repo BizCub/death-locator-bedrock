@@ -1,0 +1,7 @@
+pack.name=Death Locator ${version}
+pack.description=Death markers on the locator bar guide you back to where you died.
+commands.bizcub.death_locator.description=Configure death marker visibility or clear markers
+death_locator.use_recovery_compass=At least one player needs a recovery compass to show death markers.
+death_locator.dont_use_recovery_compass=Death markers are visible without a recovery compass.
+death_locator.clear_my_points=Your death markers have been cleared.
+death_locator.clear_all_points=All players' death markers have been cleared.

@@ -1,0 +1,32 @@
+{
+  "version": "0.1.1",
+  "minEngineVersion": "1.26.70",
+  "authors": [
+    "BizCub"
+  ],
+  "githubRepository": "BizCub/death-locator-bedrock",
+  "curseforgeProjectId": null,
+  "dependencies": {
+    "@minecraft/server": "2.12.0"
+  },
+  "behavior": {
+    "uuid": "52cc8cf0-2a88-4428-8bdc-17c315999881",
+    "modules": [
+      {
+        "type": "script",
+        "language": "javascript",
+        "uuid": "08a225d9-90f6-4926-8228-5cd7fb8a2d2d",
+        "entry": "scripts/main.js"
+      }
+    ]
+  },
+  "resource": {
+    "uuid": "9407dd10-cf6e-4dfb-a65e-37052be16929",
+    "modules": [
+      {
+        "type": "resources",
+        "uuid": "abf3d60a-b2f5-46bd-92e9-6452ef04cb30"
+      }
+    ]
+  }
+}

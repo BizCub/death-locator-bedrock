@@ -1,0 +1,7 @@
+pack.name=Death Locator ${version}
+pack.description=Метки на панели навигации помогают вернуться к местам гибели.
+commands.bizcub.death_locator.description=Настроить показ меток смерти или удалить метки
+death_locator.use_recovery_compass=Для показа меток хотя бы одному игроку нужен компас восстановления.
+death_locator.dont_use_recovery_compass=Метки смерти видны без компаса восстановления.
+death_locator.clear_my_points=Ваши метки смерти удалены.
+death_locator.clear_all_points=Метки смерти всех игроков удалены.
